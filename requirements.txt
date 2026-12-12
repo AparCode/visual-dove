@@ -1,0 +1,7 @@
+# Tested with Python 3.12. NumPy is pinned below 2.0 on purpose: with
+# NumPy 2's type promotion rules, the bar heights become float32 values
+# that pygame.draw.rect rejects ("rect argument is invalid").
+pygame==2.6.1
+librosa==0.10.2.post1
+numpy==1.26.4
+pillow==13.0.0
